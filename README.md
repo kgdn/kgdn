@@ -103,13 +103,5 @@
   </tr>
 </table>
 
-<!-- stats: redrawn daily by .github/workflows/stats.yml -->
-### by the numbers
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/dark.svg">
-  <img src="assets/stats/light.svg" width="100%" alt="92 stars and 10 forks on buffet, 560+ commits including 220+ in 2026, 8 merged pull requests including 5 in other people's projects">
-</picture>
-
 <!-- links -->
 <p align="center">more at <a href="https://kgdn.dev">kgdn.dev</a></p>
