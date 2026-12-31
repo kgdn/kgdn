@@ -1,11 +1,11 @@
 <!-- banner: follows the visitor's light or dark theme -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner/dark.svg">
-  <img src="assets/banner/light.svg" width="100%" alt="Pixel art of a curly-haired person typing on a laptop. kgdn at github: software engineer from Scotland, working on CI/CD, signing and hardening">
+  <img src="assets/banner/light.svg" width="100%" alt="Pixel art of a curly-haired person typing on a laptop. kgdn at github: software engineer from Scotland, working on CI/CD, signing and hardening, into vinyl, planes and mesh radios">
 </picture>
 
 <!-- intro -->
-<p align="center"><i>I make software easier to build and harder to break.</i></p>
+<p align="center"><i>i make software easier to build and harder to break.</i></p>
 
 <!-- tools -->
 ### what i do
@@ -20,7 +20,7 @@
   <tr>
     <td width="150"><b>security</b></td>
     <td width="696">
-      <kbd><img src="assets/icons/signing.svg" width="12" height="12" alt="">&nbsp;Code&nbsp;signing</kbd>
+      <kbd><img src="assets/icons/signing.svg" width="12" height="12" alt="">&nbsp;code&nbsp;signing</kbd>
       <kbd><img src="assets/icons/packaging.svg" width="12" height="12" alt="">&nbsp;RPM&nbsp;packaging</kbd>
       <kbd><img src="assets/icons/hardening.svg" width="12" height="12" alt="">&nbsp;Linux&nbsp;hardening</kbd>
     </td>
@@ -34,10 +34,12 @@
     </td>
   </tr>
   <tr>
-    <td width="150"><b>containers</b></td>
+    <td width="150"><b>platforms</b></td>
     <td width="696">
       <kbd><img src="assets/icons/docker.svg" width="12" height="12" alt="">&nbsp;Docker</kbd>
       <kbd><img src="assets/icons/podman.svg" width="12" height="12" alt="">&nbsp;Podman</kbd>
+      <kbd><img src="assets/icons/rhel.svg" width="12" height="12" alt="">&nbsp;RHEL</kbd>
+      <kbd><img src="assets/icons/rocky-linux.svg" width="12" height="12" alt="">&nbsp;Rocky&nbsp;Linux</kbd>
     </td>
   </tr>
   <tr>
@@ -47,13 +49,6 @@
       <kbd><img src="assets/icons/grafana.svg" width="12" height="12" alt="">&nbsp;Grafana</kbd>
       <kbd><img src="assets/icons/loki.svg" width="12" height="12" alt="">&nbsp;Loki</kbd>
       <kbd><img src="assets/icons/alloy.svg" width="12" height="12" alt="">&nbsp;Alloy</kbd>
-    </td>
-  </tr>
-  <tr>
-    <td width="150"><b>systems</b></td>
-    <td width="696">
-      <kbd><img src="assets/icons/rhel.svg" width="12" height="12" alt="">&nbsp;RHEL</kbd>
-      <kbd><img src="assets/icons/rocky-linux.svg" width="12" height="12" alt="">&nbsp;Rocky&nbsp;Linux</kbd>
     </td>
   </tr>
   <tr>
@@ -72,7 +67,7 @@
   <tr>
     <td width="150"><a href="https://github.com/kgdn/buffet"><b>buffet</b></a></td>
     <td width="696">
-      Virtual machines in your browser. My dissertation project<br>
+      virtual machines in your browser. my dissertation: 90+ stars, succeeded by banquet<br>
       <kbd><img src="assets/icons/python.svg" width="12" height="12" alt="">&nbsp;Python</kbd>
       <kbd><img src="assets/icons/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript</kbd>
       <kbd><img src="assets/icons/flask.svg" width="12" height="12" alt="">&nbsp;Flask</kbd>
@@ -84,7 +79,7 @@
   <tr>
     <td width="150"><b>banquet</b><br><sub>private</sub></td>
     <td width="696">
-      Buffet's grown-up successor: virtual labs for exams, security training and interviews<br>
+      buffet's grown-up successor: virtual labs for exams, security training and interviews<br>
       <kbd><img src="assets/icons/python.svg" width="12" height="12" alt="">&nbsp;Python</kbd>
       <kbd><img src="assets/icons/typescript.svg" width="12" height="12" alt="">&nbsp;TypeScript</kbd>
       <kbd><img src="assets/icons/flask.svg" width="12" height="12" alt="">&nbsp;Flask</kbd>
@@ -96,7 +91,7 @@
   <tr>
     <td width="150"><a href="https://github.com/kgdn/kinematica"><b>kinematica</b></a></td>
     <td width="696">
-      A Discord bot with a bit of everything<br>
+      a Discord bot with a bit of everything<br>
       <kbd><img src="assets/icons/python.svg" width="12" height="12" alt="">&nbsp;Python</kbd>
       <kbd><img src="assets/icons/discord.svg" width="12" height="12" alt="">&nbsp;Discord</kbd>
     </td>
