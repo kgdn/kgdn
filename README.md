@@ -44,6 +44,7 @@
     <td width="150"><b>systems</b></td>
     <td width="696">
       <kbd><img src="assets/icons/rhel.svg" width="12" height="12" alt="">&nbsp;RHEL</kbd>
+      <kbd><img src="assets/icons/rocky-linux.svg" width="12" height="12" alt="">&nbsp;Rocky&nbsp;Linux</kbd>
     </td>
   </tr>
   <tr>
