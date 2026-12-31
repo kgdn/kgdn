@@ -1,20 +1,105 @@
-```bash
-kgdn@github:~/$ cat /etc/motd
-```
+<!-- banner: follows the visitor's light or dark theme -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner/dark.svg">
+  <img src="assets/banner/light.svg" width="100%" alt="Pixel art of a curly-haired person typing on a laptop. kgdn at github: software engineer from Scotland, working on CI/CD, signing and hardening">
+</picture>
 
-### hi, i'm [kieran](https://kgdn.dev).
+<!-- intro -->
+<p align="center"><i>I make software easier to build and harder to break.</i></p>
 
-<hr>
+<!-- tools -->
+### what i do
 
-<div align="center">
-    <img align="center" src="https://img.shields.io/badge/macOS-FFFFFF?style=for-the-badge&logo=apple&logoColor=black" />
-    <img align="center" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-    <img align="center" src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" />
-    <img align="center" src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
-    <img align="center" src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-    <img align="center" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    <img align="center" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-    <img align="center" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=TypeScript&logoColor=FFFFFF" />
-    <img align="center" src="https://img.shields.io/badge/Flask-44aec1?style=for-the-badge&logo=flask&logoColor=white" />
-    <img align="center" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</div>
+<table>
+  <tr>
+    <td width="150"><b>pipelines</b></td>
+    <td width="696">
+      <kbd><img src="assets/icons/gitlab.svg" height="12" alt="">&nbsp;GitLab CI/CD</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>security</b></td>
+    <td width="696">
+      <kbd><img src="assets/icons/signing.svg" height="12" alt="">&nbsp;Code&nbsp;signing</kbd>
+      <kbd><img src="assets/icons/packaging.svg" height="12" alt="">&nbsp;RPM&nbsp;packaging</kbd>
+      <kbd><img src="assets/icons/hardening.svg" height="12" alt="">&nbsp;Linux&nbsp;hardening</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>automation</b></td>
+    <td width="696">
+      <kbd><img src="assets/icons/ansible.svg" height="12" alt="">&nbsp;Ansible</kbd>
+      <kbd><img src="assets/icons/python.svg" height="12" alt="">&nbsp;Python</kbd>
+      <kbd><img src="assets/icons/bash.svg" height="12" alt="">&nbsp;Bash</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>containers</b></td>
+    <td width="696">
+      <kbd><img src="assets/icons/docker.svg" height="12" alt="">&nbsp;Docker</kbd>
+      <kbd><img src="assets/icons/podman.svg" height="12" alt="">&nbsp;Podman</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>systems</b></td>
+    <td width="696">
+      <kbd><img src="assets/icons/rhel.svg" height="12" alt="">&nbsp;RHEL</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>ai tools</b></td>
+    <td width="696">
+      <kbd><img src="assets/icons/claude-code.svg" height="12" alt="">&nbsp;Claude&nbsp;Code</kbd>
+      <kbd><img src="assets/icons/opencode.svg" height="12" alt="">&nbsp;opencode</kbd>
+    </td>
+  </tr>
+</table>
+
+<!-- projects: languages first, then frameworks, then everything else -->
+### things i've made
+
+<table>
+  <tr>
+    <td width="150"><a href="https://github.com/kgdn/buffet"><b>buffet</b></a></td>
+    <td width="696">
+      Virtual machines in your browser. My dissertation project<br>
+      <kbd><img src="assets/icons/python.svg" height="12" alt="">&nbsp;Python</kbd>
+      <kbd><img src="assets/icons/typescript.svg" height="12" alt="">&nbsp;TypeScript</kbd>
+      <kbd><img src="assets/icons/flask.svg" height="12" alt="">&nbsp;Flask</kbd>
+      <kbd><img src="assets/icons/react.svg" height="12" alt="">&nbsp;React</kbd>
+      <kbd><img src="assets/icons/qemu.svg" height="12" alt="">&nbsp;QEMU</kbd>
+      <kbd><img src="assets/icons/docker.svg" height="12" alt="">&nbsp;Docker</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>banquet</b><br><sub>private</sub></td>
+    <td width="696">
+      Buffet's grown-up successor: virtual labs for exams, security training and interviews<br>
+      <kbd><img src="assets/icons/python.svg" height="12" alt="">&nbsp;Python</kbd>
+      <kbd><img src="assets/icons/typescript.svg" height="12" alt="">&nbsp;TypeScript</kbd>
+      <kbd><img src="assets/icons/flask.svg" height="12" alt="">&nbsp;Flask</kbd>
+      <kbd><img src="assets/icons/react.svg" height="12" alt="">&nbsp;React</kbd>
+      <kbd><img src="assets/icons/qemu.svg" height="12" alt="">&nbsp;QEMU</kbd>
+      <kbd><img src="assets/icons/docker.svg" height="12" alt="">&nbsp;Docker</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><a href="https://github.com/kgdn/kinematica"><b>kinematica</b></a></td>
+    <td width="696">
+      A Discord bot with a bit of everything<br>
+      <kbd><img src="assets/icons/python.svg" height="12" alt="">&nbsp;Python</kbd>
+      <kbd><img src="assets/icons/discord.svg" height="12" alt="">&nbsp;Discord</kbd>
+    </td>
+  </tr>
+</table>
+
+<!-- stats: redrawn daily by .github/workflows/stats.yml -->
+### by the numbers
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/dark.svg">
+  <img src="assets/stats/light.svg" width="100%" alt="92 stars and 10 forks on buffet, 560+ commits including 220+ in 2026, 8 merged pull requests including 5 in other people's projects">
+</picture>
+
+<!-- links -->
+<p align="center">more at <a href="https://kgdn.dev">kgdn.dev</a></p>
