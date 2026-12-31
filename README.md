@@ -41,6 +41,15 @@
     </td>
   </tr>
   <tr>
+    <td width="150"><b>monitoring</b></td>
+    <td width="696">
+      <kbd><img src="assets/icons/prometheus.svg" width="12" height="12" alt="">&nbsp;Prometheus</kbd>
+      <kbd><img src="assets/icons/grafana.svg" width="12" height="12" alt="">&nbsp;Grafana</kbd>
+      <kbd><img src="assets/icons/loki.svg" width="12" height="12" alt="">&nbsp;Loki</kbd>
+      <kbd><img src="assets/icons/alloy.svg" width="12" height="12" alt="">&nbsp;Alloy</kbd>
+    </td>
+  </tr>
+  <tr>
     <td width="150"><b>systems</b></td>
     <td width="696">
       <kbd><img src="assets/icons/rhel.svg" width="12" height="12" alt="">&nbsp;RHEL</kbd>
